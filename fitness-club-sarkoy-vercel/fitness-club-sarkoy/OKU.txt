@@ -1,0 +1,31 @@
+FITNESS CLUB ŞARKÖY - WEB SİTESİ PAKETİ
+
+DOSYALAR (site dosyaları public/ klasöründe; vercel.json kökte)
+  index.html          site (tek sayfa; ayarlar en üstte "SİTE AYARLARI" bölümünde)
+  yonetim.html        yönetim paneline giriş (sitede bağlantısı yoktur)
+  hero.mp4 / .webm / hero-mobile.mp4   ana sayfa videosu (aynı adla değiştirilebilir)
+  gorseller/          hakkimizda.jpg (aynı adla değiştirilebilir)
+  vercel.json, robots.txt, sitemap.xml, 404.html, favicon.png, apple-touch-icon.png, og.jpg
+  veritabani/         SQL dosyaları ve KURULUM.md (Supabase, e-posta, Telegram)
+  YAYINLA.md          GitHub ve Vercel adımları
+
+VS CODE İLE ÇALIŞTIRMAK
+  Klasörü VS Code'da aç > public/index.html üzerinde sağ tık > "Open with Live Server" (veya public/index.html'e çift tıkla).
+  Video çalışmazsa adres çubuğunun sonuna #videotest ekle.
+
+DÜZENLEMEK
+  index.html içinde "SİTE AYARLARI" (telefon, Instagram, adres, fiyatlar, ürünler, kategoriler, metinler).
+  Veritabanı bağlıyken bu bilgiler Supabase > Table Editor'den (settings, products, categories, plans) değişir.
+
+YÖNETİM PANELİ NASIL AÇILIR
+  Yayında: https://siteadresi/yonetim - Supabase'te oluşturulan yönetici e-postası ve şifresiyle.
+  Bilgisayarda deneme (veritabanı bağlı değilken): public/yonetim.html, şifre admin123.
+
+YAYINDAN ÖNCE YAPILACAKLAR
+  [ ] veritabani/KURULUM.md adımları (Supabase, Telegram, e-posta, yönetici hesabı)
+  [ ] Telefon, Instagram, WhatsApp, çalışma saatleri, mağaza bağlantıları
+  [ ] Ürünleri, fiyatları, stokları ve hakkımızda metnini gerçek bilgilerle değiştir
+  [ ] KVKK metnini (taslak) bir uzmana onaylat
+  [ ] Apple/Google'ın resmi uygulama rozetlerini kullan
+  [ ] Yayından sonra ALANADI yazan yerleri gerçek adresle değiştir
+  [ ] Telefonda dene: video, menü, arama, rezervasyon, WhatsApp
